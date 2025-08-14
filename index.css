@@ -1,0 +1,92 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+}
+
+body {
+  background-image: url('fivem1.png');
+  background-repeat: no-repeat;
+  background-size: cover;   /* تصغير شوية */
+  background-position: center;
+  background-attachment: scroll;
+  min-height: 200vh;
+}
+
+.page {
+  min-height: 200vh;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+.hero {
+  padding: 48px 24px;
+}
+
+.content {
+  padding: 24px;
+  max-width: 900px;
+  line-height: 1.8;
+}
+h1 {
+  color:red;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.text1 {
+  font-size: 30px;
+  color: greenyellow;
+  margin-top: 10px;
+}
+.btn {
+  display: inline-block;
+  background-color: midnightblue;
+  color: white;            
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.content {
+    margin-top: 100px; /* ينزل كل المحتوى مرة واحدة */
+}
+
+h2 {
+    color: blueviolet;
+    font-size: x-large;
+}
+
+.content p {
+    font-size: x-large;
+    color: red;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding: 12px; /* تصغير الحواف */
+    margin-top: 50px; /* تقليل المسافة */
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .text1 {
+    font-size: 20px;
+    text-align: center; /* النص في المنتصف */
+  }
+
+  .btn {
+    width: 100%; /* الزر بعرض الشاشة */
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+  }
+
+  h2, .content p {
+    font-size: 18px;
+    text-align: center; /* توسيط النصوص */
+  }
+}
